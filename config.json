@@ -19,7 +19,7 @@
     },
     "com.instagram.android": {
       "name": "instagram",
-      "repo": "southstar21/morphe-patches",
+      "repo": "southstar21dev/southstar21-patches",
       "branch": "main",
       "apkmirror_path": "instagram/instagram-instagram",
       "display_name": "Instagram"
